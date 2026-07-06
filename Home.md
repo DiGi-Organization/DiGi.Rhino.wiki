@@ -2,6 +2,8 @@
 
 Core helper library wrapping RhinoCommon APIs, document lifecycle handlers, and basic CAD utility functions.
 
+* **Target Framework:** `net8.0-windows`
+
 ### 🔗 Dependencies
 *   [DiGi.Core](https://github.com/ZiolkowskiJakub/DiGi.Core/wiki)
 *   [DiGi.Geometry](https://github.com/ZiolkowskiJakub/DiGi.Geometry/wiki)
