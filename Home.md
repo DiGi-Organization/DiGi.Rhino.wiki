@@ -1,5 +1,3 @@
-# DiGi.Rhino Wiki
-
 Core helper library wrapping RhinoCommon APIs, document lifecycle handlers, and basic CAD utility functions.
 
 * **Target Framework:** `net8.0-windows`
